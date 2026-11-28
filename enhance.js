@@ -1484,10 +1484,10 @@
   var PROJECTS = [
     ['Hi-Wash Designs', 'Social · Print · 3D', 'HiWash-Brand-Collateral.dc.html', 'assets_web/projects/hiwashwork/cover.webp'],
     ['Mr Valet', 'Branding · Social · 3D · Print', 'Mr-Valet.dc.html', 'assets_web/projects/Mr Valet/cover.webp'],
-    ['Al Sharqi Holding', 'Social · Stories · Company Profile', 'Al-Sharqi-Holding.dc.html', 'assets_web/projects/Al Sharqi/cover.webp'],
     ['Skyora', 'Real Estate · Branding · Print', 'Skyora.dc.html', 'assets_web/projects/skyora/cover.webp'],
     ['Home Care Plus', 'Brand Identity · Logo · Guidelines', 'Home-Care-Plus.dc.html', 'assets_web/projects/Infinity Hospitality/cover.webp'],
-    ['Killian Social Media', 'Social Media', 'Killian-Social-Media.dc.html', 'assets_web/projects/killian/cover.webp']
+    ['Killian Social Media', 'Social Media', 'Killian-Social-Media.dc.html', 'assets_web/projects/killian/cover.webp'],
+    ['Al Sharqi Holding', 'Social · Stories · Company Profile', 'Al-Sharqi-Holding.dc.html', 'assets_web/projects/Al Sharqi/cover.webp']
   ];
 
   /* Browse-by-category pages: the same work indexed by discipline instead of
