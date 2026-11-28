@@ -3,4 +3,4 @@ Allow: /
 Disallow: /Hiwash-Company-Profile.dc.html
 Disallow: /YouTube-Thumbnails.dc.html
 
-Sitemap: https://aashxq.distortedmediasl.workers.dev/sitemap.xml
+Sitemap: https://aashxq.pages.dev/sitemap.xml
